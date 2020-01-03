@@ -9,3 +9,4 @@
 * [SmartCockpit Systems Descriptions](http://www.smartcockpit.com/plane/BOMBARDIER/CRJ-700-900-SERIES.html)
 * ["DEVELOPMENT OF HIGH-LIFT SYSTEMS FOR THE BOMBARDIER CRJ-700"](http://icas.org/ICAS_ARCHIVE/ICAS2002/PAPERS/3101.PDF)
 * [Wikipedia - CRJ700 Series](https://en.wikipedia.org/wiki/Bombardier_CRJ700_series)
+* [360° cockpit image by schnurstracks.de (CRJ700)](https://360.schnurstracks.de/panoramafotografie/cockpit/cockpit-panorama-bombardier.html)
